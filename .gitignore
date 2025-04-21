@@ -6,10 +6,8 @@ __pycache__/
 .venv
 migrations/
 # Ignore IDE-specific files
-.vscode/
 .idea/
 
-.env
 # Ignore logs
 *.log
 instance/
@@ -18,3 +16,5 @@ main.py
 models.py
 sample.txt
 text_summarization.py
+config.bat
+node_modules

@@ -1,4 +1,5 @@
 #app.py
+import utils.session
 from flask import Flask, render_template, request, redirect, url_for, session, jsonify
 from extractive_summarization import extractive_sum
 from abstractive_summarization import abstractive_sum
